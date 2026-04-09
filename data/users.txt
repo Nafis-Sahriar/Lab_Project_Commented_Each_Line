@@ -1,0 +1,2 @@
+ADMIN-001|admin|admin123|Default Admin|ADMIN||
+USR-6E03F4AB|nafis011|nafis011|Nafis Sahriar Redwan|CUSTOMER|01618965833|128/2 East Brahmondi Narsingdi
